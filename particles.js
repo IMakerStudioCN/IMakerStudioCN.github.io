@@ -87,6 +87,16 @@
   cdn?.addEventListener('error', local, { once: true });
 })();
 
+// A portrait viewport otherwise crops out the moving rim. Frame the same model
+// above the mobile links without changing its motion or the fluid coordinates.
+function frameField(camera, width, height) {
+  camera.aspect = width / height;
+  const portrait = width <= 760 && height > width;
+  camera.zoom = portrait ? Math.min(.6, camera.aspect * .92) : 1;
+  camera.updateProjectionMatrix();
+  if (portrait) camera.projectionMatrix.elements[9] -= .24;
+}
+
 function createGPUField(canvas, context, THREE) {
   // ---------------------------------------------------------------
   // Shared GLSL chunks (ported from the atlab.io shader bundle)
@@ -645,7 +655,7 @@ function createGPUField(canvas, context, THREE) {
   function resize() {
     stage.width = window.innerWidth; stage.height = window.innerHeight;
     renderer.setSize(stage.width, stage.height);
-    camera.aspect = stage.width / stage.height; camera.updateProjectionMatrix();
+    frameField(camera, stage.width, stage.height);
     fluidRT.dispose();
     fluidRT = new THREE.WebGLRenderTarget(stage.width, stage.height, { depthBuffer: false, stencilBuffer: false });
     renderer.getDrawingBufferSize(resolution);

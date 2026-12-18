@@ -36,8 +36,7 @@ function createCanvasField(canvas, THREE) {
     canvas.style.width = `${width}px`;
     canvas.style.height = `${height}px`;
     ctx.scale(dpr, dpr);
-    camera.aspect = width / height;
-    camera.updateProjectionMatrix();
+    frameField(camera, width, height);
   }
   resize();
   window.addEventListener('resize', resize);

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="认识 IMaker 工作室，了解学生团队如何设计交互、开发游戏和创作影像。">
+  <title>工作室介绍 · IMaker 工作室</title>
+  <link rel="icon" href="./assets/imaker.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script id="three-cdn" async src="https://cdn.jsdelivr.net/npm/three@0.150.1/build/three.min.js"></script>
+  <script defer src="./particles.js"></script>
+</head>
+<body class="inner about" id="top">
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <header class="mast">
+    <a class="brand" href="./index.html" aria-label="IMaker 工作室首页"><img src="./assets/imaker.svg" width="40" height="40" alt=""><span>IMaker<small>Creative Studio</small></span></a>
+    <button class="motion-toggle" type="button">暂停动效</button>
+    <nav aria-label="主要导航">
+      <a href="./index.html">首页</a>
+      <a href="./about.html" aria-current="page">介绍</a>
+      <a href="./works.html">作品展示</a>
+      <a href="./privacy.html">隐私政策</a>
+    </nav>
+  </header>
+  <main class="spread">
+    <div class="sidebar">
+      <p class="label">[01 / About us]</p>
+      <h1>工作室介绍</h1>
+      <div class="thumb"><video aria-hidden="true" autoplay muted loop playsinline preload="metadata" poster="./assets/studio.webp" src="./assets/studio.mp4"></video></div>
+      <nav class="contents" aria-label="介绍目录">
+        <a href="#studio">工作室 <span>Studio</span></a>
+        <a href="#design">交互设计 <span>Design</span></a>
+        <a href="#code">游戏开发 <span>Code</span></a>
+        <a href="#motion">影像创作 <span>Motion</span></a>
+      </nav>
+    </div>
+    <article class="reader">
+      <section id="studio">
+        <h2>[Studio / 关于我们]</h2>
+        <p>IMaker 工作室由不同年级的学生组成。有人写程序，有人画画、剪片子，也有人最善于在试玩时找出那些让人卡住的地方。</p>
+        <p>我们一起做有完整故事的游戏，也把一段有意思的交互单独做成小作品。每届成员都会留下自己的制作笔记，供下一届接着试。</p>
+      </section>
+      <section id="design">
+        <h2>[Design / 交互设计]</h2>
+        <p>以《会反弹的果冻测试》为例。果冻碰到地面，要先压扁多少？再次弹起时，应该比上一次低多少？这些细节决定了它看起来像果冻，还是像一颗皮球。</p>
+        <a href="./works.html#interactive">查看交互实验 →</a>
+      </section>
+      <section id="code">
+        <h2>[Code / 游戏开发]</h2>
+        <p>从能操作的第一个场景，到可以独立运行的版本，我们一遍遍试玩，调整操作、画面和声音。工作室的《浮言杂浪》是一款可以离线游玩的 Windows 单机游戏。</p>
+        <a href="./works.html#games">浏览游戏作品 →</a>
+      </section>
+      <section id="motion">
+        <h2>[Motion / 影像创作]</h2>
+        <p>影像是我们讲故事的另一种方式。剪掉几帧画面，或把声音提前半秒，镜头之间的关系就会改变。成员的两部影像作品已在哔哩哔哩发布。</p>
+        <a href="./works.html#videos">观看成员影像 →</a>
+      </section>
+      <section class="connect">
+        <h2>[Connect / 联系我们]</h2>
+        <a href="https://github.com/IMakerStudioCN" target="_blank" rel="noopener noreferrer">GitHub → IMakerStudioCN ↗</a>
+        <a href="mailto:3415422026@qq.com">Mail → 3415422026@qq.com</a>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
